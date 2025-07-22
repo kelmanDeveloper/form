@@ -1,0 +1,27 @@
+{
+  "name": "vue-accounts-manager",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "type-check": "vue-tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "pinia": "^2.1.7",
+    "naive-ui": "^2.35.0",
+    "@vicons/antd": "^0.12.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.0",
+    "@vue/compiler-core": "^3.4.0",
+    "@vue/compiler-dom": "^3.4.0",
+    "@vue/compiler-sfc": "^3.4.0",
+    "typescript": "^5.2.2",
+    "vue-tsc": "^2.0.6",
+    "vite": "^5.0.0"
+  }
+} 
